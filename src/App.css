@@ -1,0 +1,9 @@
+.app {
+  min-height: 100vh;
+  background: linear-gradient(to right, #74ebd5, #9face6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 50px;
+  font-family: Arial, sans-serif;
+}
